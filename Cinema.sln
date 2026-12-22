@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cinema", "Cinema\Cinema.csproj", "{1F06C0B7-BBE0-41E9-BC12-D688EF83B268}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CinemaClient", "CinemaClient\CinemaClient.csproj", "{35B37CD0-7757-4761-9F38-F3FA5632D27C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F06C0B7-BBE0-41E9-BC12-D688EF83B268}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F06C0B7-BBE0-41E9-BC12-D688EF83B268}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F06C0B7-BBE0-41E9-BC12-D688EF83B268}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F06C0B7-BBE0-41E9-BC12-D688EF83B268}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35B37CD0-7757-4761-9F38-F3FA5632D27C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35B37CD0-7757-4761-9F38-F3FA5632D27C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35B37CD0-7757-4761-9F38-F3FA5632D27C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35B37CD0-7757-4761-9F38-F3FA5632D27C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A90A5124-9BBA-40DF-90EF-1EBE2110943C}
+	EndGlobalSection
+EndGlobal
